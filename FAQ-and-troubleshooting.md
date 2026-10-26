@@ -38,7 +38,7 @@ Console warnings about `renderChatMessage` deprecation come from other modules, 
 
 ## Reporting a bug
 
-Open an issue at https://github.com/Thriceisalways/DND-QuickPay/issues, or email support@fenestra.gripe. Include the Foundry version, the module version, steps to reproduce, and any red console errors.
+Open an issue at https://github.com/Fenestra-Games/DND-QuickPay/issues, or email support@fenestra.gripe. Include the Foundry version, the module version, steps to reproduce, and any red console errors.
 
 > [!IMPORTANT]
 > **AMEND:** Add any real questions players ask you here.

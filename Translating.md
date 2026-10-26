@@ -25,7 +25,7 @@ A string missing from your file falls back to English, so a partial translation 
 
 ## Contributing a translation
 
-Open a pull request or an issue at https://github.com/Thriceisalways/DND-QuickPay with your `lang/<code>.json`.
+Open a pull request or an issue at https://github.com/Fenestra-Games/DND-QuickPay with your `lang/<code>.json`.
 
 > [!IMPORTANT]
 > Would you like to assist with localising this module for another language?

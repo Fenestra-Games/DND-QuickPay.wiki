@@ -10,7 +10,7 @@
 
 1. Open **Add-on Modules** in the Foundry setup screen and choose **Install Module**.
 2. Paste this into **Manifest URL**:
-   `https://github.com/Thriceisalways/DND-QuickPay/releases/latest/download/module.json`
+   `https://github.com/Fenestra-Games/DND-QuickPay/releases/latest/download/module.json`
 3. Install **socketlib** the same way (search for it).
 4. Launch your world, open **Manage Modules**, and enable **DND QuickPay** and **socketlib**.
 
